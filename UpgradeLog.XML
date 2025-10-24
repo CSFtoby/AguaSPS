@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="Pry_ASPCliente">
+</Property><Property Name="Solution File" Value="C:\Coopsafa\CoopSafa\Asp\Vs2010\Pry_ASPCliente.sln">
+</Property><Property Name="Date" Value="Martes, 29 de Junio de 2010">
+</Property><Property Name="Time" Value="09:48 a.m.">
+</Property></Properties><Event ErrorLevel="0" Project="ASP_Cliente" Source="WF_consumir\ASP_Cliente.csproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ASP_Cliente" Source="WF_consumir\ASP_Cliente.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="Pry_ASPCliente.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="Pry_ASPCliente.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ASP_Cliente" Source="WF_consumir\ASP_Cliente.csproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>
